@@ -194,3 +194,5 @@ npm run preview
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+## Team Contributor
+- Satyam Birari ([@satyamb007](https://github.com/satyamb007))
